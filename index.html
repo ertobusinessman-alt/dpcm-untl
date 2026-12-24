@@ -51,10 +51,11 @@ time,.kecil{color:var(--soft);font-size:15px}
 .tiga.garis li:last-child{border-bottom:0}
 .warna{background:var(--tint)}
 .tiga{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 40px}
-.org{text-align:center}.org>div{background:var(--red);color:#fff;padding:16px;max-width:320px;margin:auto}
-.org ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;border-top:2px solid var(--link);margin-top:28px;padding-top:28px;position:relative}
-.org ul::before{content:"";position:absolute;left:50%;top:-30px;height:28px;border-left:2px solid var(--link)}
-.org li{background:var(--bg);border:1px solid var(--line);padding:16px}
+.chefe{background:var(--red);color:#fff;padding:20px 24px;margin-bottom:24px;max-width:560px}
+.plano{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px 32px}
+.plano h3{border-bottom:3px solid var(--link);padding-bottom:8px}
+.plano li{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--line);line-height:1.35}
+.plano b{flex:none}
 .cari{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:20px}
 .cari label{flex:1 1 220px;font-weight:600}
 input,select{display:block;width:100%;height:46px;margin-top:4px;font:16px "Source Sans 3",Arial,sans-serif;background:var(--bg);color:var(--ink);border:1px solid var(--soft);border-radius:6px;padding:0 12px}
@@ -64,7 +65,8 @@ footer .tiga h3{color:var(--gold);margin-bottom:12px}footer li{padding:5px 0}
 .akhir{border-top:1px solid #ffffff40;margin-top:36px;padding-top:18px;font-size:15px}
 @media(max-width:1040px){#menu{display:block}nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 16px;max-height:75vh;overflow:auto}nav.buka{display:block}nav details ul{position:static;width:auto;border:0;box-shadow:none;padding:0 0 0 14px}}
 @media(max-width:760px){.duo{grid-template-columns:minmax(0,1fr)}.tiga{grid-template-columns:minmax(0,1fr)}.fakta{grid-template-columns:repeat(2,minmax(0,1fr))}.brand small{display:none}}
-@media(max-width:480px){.berita,.org ul{grid-template-columns:minmax(0,1fr)}.hero{min-height:600px}}
+@media(min-width:481px) and (max-width:1040px){.plano{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.berita,.plano{grid-template-columns:minmax(0,1fr)}.hero{min-height:600px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style></head><body>
 <header>
@@ -72,8 +74,8 @@ footer .tiga h3{color:var(--gold);margin-bottom:12px}footer li{padding:5px 0}
 <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
 <nav id="nav" aria-label="Menu principal">
 <a href="#inicio">Início</a>
-<details><summary>Sobre</summary><ul><li><a href="#perfil">Perfil</a></li><li><a href="#visao">Visão e missão</a></li></ul></details>
-<details><summary>Ensino</summary><ul><li><a href="#ensino">Licenciatura</a></li><li><a href="#areas">Áreas de formação</a></li></ul></details>
+<details><summary>Sobre</summary><ul><li><a href="#perfil">Perfil</a></li><li><a href="#visao">Visão e missão</a></li><li><a href="#estrutura">Direção e docentes</a></li></ul></details>
+<details><summary>Ensino</summary><ul><li><a href="#ensino">Licenciatura</a></li><li><a href="#areas">Áreas de formação</a></li><li><a href="#plano">Plano curricular</a></li></ul></details>
 <a href="#contactos">Contactos</a>
 </nav></header>
 <main>
@@ -97,15 +99,18 @@ footer .tiga h3{color:var(--gold);margin-bottom:12px}footer li{padding:5px 0}
 <div><h2>Sobre o DPCM</h2><p>O processo de criação começou em 2006 e foi retomado em 2008. O departamento foi formalmente criado em 2017 e abriu as aulas em 2018, com 124 estudantes.</p><br><p>É um dos sete departamentos da Faculdade de Agricultura da UNTL, no campus de Hera, em Díli. O curso começou centrado na pesca tradicional e combina várias disciplinas com uma forte componente prática.</p></div>
 <div id="visao"><h3>Visão</h3><p>Excelência e liderança nas ciências e tecnologias das pescas e da aquicultura, ao serviço da economia azul e do Objetivo de Desenvolvimento Sustentável 14.</p><br><h3>Missão</h3><ul class="garis" style="margin-top:12px"><li>Preparar os estudantes para a vida profissional.</li><li>Desenvolver a ciência aplicada no ensino e na investigação.</li><li>Acompanhar o estado do ambiente e apoiar a segurança alimentar.</li></ul></div>
 </section>
-<section class="band" id="ensino">
-<div><h2>Licenciatura em pescas e ciências do mar</h2><p>Prepara especialistas capazes de usar e proteger os recursos marinhos de forma sustentável.</p></div>
-</section>
+<section class="band warna" id="estrutura" style="padding-top:0"><h2>Direção e docentes</h2>
+<div class="chefe"><h3>Walter Oliveira Soares, L.Agr.Pe., M.Si</h3>Diretor do departamento</div><ul class="tiga garis" id="so"></ul></section>
+<section class="band duo" id="ensino">
+<div><h2>Licenciatura em Pescas e Ciência Marinha</h2><p>Prepara especialistas capazes de usar e proteger os recursos marinhos de forma sustentável.</p></div>
+<ul class="garis"><li><b>Duração:</b> 8 semestres</li><li><b>Créditos:</b> 240</li><li><b>Disciplinas:</b> 45, incluindo estágio e monografia</li></ul></section>
 <section class="band" id="areas" style="padding-top:0"><h2>Áreas de formação</h2><ul class="tiga garis" id="bd"></ul></section>
+<section class="band warna" id="plano"><h2>Plano curricular</h2><div class="plano" id="pl"></div><p class="kecil" style="margin-top:24px">O número junto de cada disciplina indica os créditos.</p></section>
 </main>
 <footer class="band" id="contactos"><h2>Contacte o DPCM</h2><div class="tiga">
-<div><h3>Sede</h3><ul><li>Campus de Hera, Díli, Timor-Leste</li><li>Faculdade de Agricultura, UNTL</li></ul></div>
+<div><h3>Sede</h3><ul><li>Avenida Akanuno, Hera, Díli, Timor-Leste</li><li>Faculdade de Agricultura, UNTL</li></ul></div>
 <div><h3>Contactos</h3><ul><li>Faculdade: <a href="mailto:fagri@untl.edu.tl">fagri@untl.edu.tl</a></li></ul></div>
-<div><h3>Ligações rápidas</h3><ul><li><a href="https://fagri.untl.edu.tl/">Faculdade de Agricultura</a></li><li><a href="https://www.untl.edu.tl/">UNTL</a></li></ul></div>
+<div><h3>Ligações rápidas</h3><ul><li><a href="https://fagri.untl.edu.tl/">Faculdade de Agricultura</a></li><li><a href="https://www.untl.edu.tl/">UNTL</a></li><li><a href="#estrutura">Direção e docentes</a></li></ul></div>
 </div><p class="akhir">© 2026 <span>Departamento de Pescas e Ciência Marinha</span> (DPCM)</p></footer>
 <script>{
 // Substituir o conteúdo abaixo pelos dados oficiais do DPCM.
@@ -113,6 +118,18 @@ const fakta=[["368","Estudantes",'<circle cx="16" cy="15" r="7"/><circle cx="33"
 const bidang=["Pescas","Aquicultura","Recursos marinhos","Biotecnologia marinha","Gestão costeira","Proteção dos recursos naturais"];
 const $=i=>document.getElementById(i),isi=(i,a,f)=>$(i).innerHTML=a.map(f).join('');
 isi('fakta',fakta,([n,l,s])=>`<div><svg viewBox="0 0 48 48" aria-hidden="true">${s}</svg><b>${n}</b>${l}</div>`);
+const docentes=[["Alzira de Jesus dos Santos","L.PCMar., M.Si"],["Amenica Machado Fernandes",""],["Anastasia S.E. Purwatiningshi","Dr. Ir., M.Si"],["Johana D.J. Janwarin","S.Pi"],["Juliao A. Correia",""],["Julieta Nunes de Oliveira","L.PCMar., M.Kel"],["Lamdor Sitorus",""],["Lucio Belo","M.Sc."],["Maria de Fatima Noronha",""],["Mario Marques Cabral","Ph.D."],["Mario Viegas Tilman","L.Agr.Ec., M.Si"],["Norberto Gomes de Araujo","L.PCMar., M.Kel"],["Pascoal M. Belo",""],["Salensia H. Afonso",""],["Vicente de Paulo Correia",""],["Vionencia",""]];
+isi('so',docentes,([n,g])=>`<li><h3>${n}</h3>${g?`<span class="kecil">${g}</span>`:''}</li>`);
+const plano=[
+["Semestre I",["Língua Portuguesa I",4],["Língua Tétum I",4],["Língua Inglesa I",4],["Matemática I",6],["Introdução à Ciência de Pescas",6],["Química Geral",6]],
+["Semestre II",["Língua Portuguesa II",5],["Língua Tétum II",5],["Língua Inglesa II",5],["Educação Cívica e Ética Moral",3],["Introdução à Ciência Marinha",6],["Biologia Geral",6]],
+["Semestre III",["Química Orgânica",6],["Biologia dos Peixes",4],["Botânica Aquática",6],["Empreendedorismo",4],["Ecologia Aquática",4],["Introdução à Aquacultura",6]],
+["Semestre IV",["Climatologia",6],["Limnologia",4],["Nutrição e Rações em Aquacultura",6],["Reprodução em Aquacultura",4],["Fisiologia dos Animais Aquáticos",4],["Tecnologia das Pescas",6]],
+["Semestre V",["Qualidade e Gestão da Água",6],["Engenharia da Aquacultura",4],["Patologia em Aquacultura",6],["Cultivo de Alimento Vivo",4],["Metodologia de Pesquisa",4],["Gestão Costeira Integrada",6]],
+["Semestre VI",["Marketing Pesqueiro",6],["Cadeia de Valores",4],["Gestão de Agronegócio",6],["Gestão e Avaliação do Impacto Ambiental",4],["Oceanografia",4],["Introdução a Equipamentos e Armadas de Pescas",6]],
+["Semestre VII",["Leis e Regulamento de Pesca",6],["Dinâmica Populacional",4],["Estatística e Delineamento Experimental",6],["Tecnologia de Processamento do Pescado",4],["Serviços e Prática no Campo",4],["Tecnologia de Desenvolvimento do Peixe em Tanque",6]],
+["Semestre VIII e conclusão",["Estágio e Serviço Social",12],["Seminário de Projeto e Resultado da Pesquisa",4],["Monografia",14]]];
+isi('pl',plano,([t,...d])=>`<div><h3>${t}</h3><ul>${d.map(([n,c])=>`<li><span>${n}</span><b>${c}</b></li>`).join('')}</ul></div>`);
 isi('bd',bidang,t=>`<li><h3>${t}</h3></li>`);
 const tutup=()=>{$('nav').classList.remove('buka');$('menu').setAttribute('aria-expanded','false');document.querySelectorAll('nav details').forEach(d=>d.open=false)};
 $('menu').onclick=()=>$('menu').setAttribute('aria-expanded',$('nav').classList.toggle('buka'));
