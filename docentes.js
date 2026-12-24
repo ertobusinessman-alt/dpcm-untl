@@ -6,11 +6,10 @@
 
 window.DOCENTES = `
 Walter Oliveira Soares | L.Agr.Pe., M.Si
-Alzira de Jesus dos Santos | L.PCMar., M.Si
 Anastasia S.E. Purwatiningshi | Dr. Ir., M.Si
+Mario Viegas Tilman |  L. Agr.Ec.,M.Sc
 Johana D.J. Janwarin | S.Pi
-Juliao A. Correia
+Alzira de Jesus dos Santos | L.PCMar., M.Si
 Julieta Nunes de Oliveira | L.PCMar., M.Kel
-Mario Viegas Tilman | L.Agr.Ec., M.Si
 Norberto Gomes de Araujo | L.PCMar., M.Kel
 `;
