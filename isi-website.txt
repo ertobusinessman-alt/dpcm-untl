@@ -12,13 +12,13 @@ Cara mengedit:
 # Jabatan | Nama. Urut dari paling atas. Baris terakhir harus direktur departemen.
 Reitor da Universidade Nacional Timor Lorosa’e | Prof. Doutor Joviano António da Costa, M.Eng.
 Decano da Faculdade de Agricultura | Graciano Soares Gomes, Ph.D.
-Diretor do departamento | Walter Oliveira Soares, L.Agr.Pe., M.Si
+Diretor do departamento DPCM | Walter Oliveira Soares, L.Agr.Pe., M.Si
 
 
 === BAGIAN ===
 # Bagian di bawah direktur: Jabatan | Nama. Kotak dosen dan mahasiswa muncul otomatis.
 Administração do DPCM | Apolinário R. da Costa, L.Ec
-# Vice-diretor do departamento | Nama lengkap
+# Vice-diretor do departamento | Anastasia S.E. Purwatiningshi | Dr. Ir., M.Si
 # Secretário do departamento | Nama lengkap
 # Chefe do laboratório | Nama lengkap
 
