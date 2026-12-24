@@ -68,6 +68,7 @@ time,.kecil{color:var(--soft);font-size:15px}
 .plano h3{border-bottom:3px solid var(--link);padding-bottom:8px}
 .plano li{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--line);line-height:1.35}
 .plano b{flex:none}
+.plano h3+p{margin-top:6px}
 .cari{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:20px}
 .cari label{flex:1 1 220px;font-weight:600}
 input,select{display:block;width:100%;height:46px;margin-top:4px;font:16px "Source Sans 3",Arial,sans-serif;background:var(--bg);color:var(--ink);border:1px solid var(--soft);border-radius:6px;padding:0 12px}
@@ -132,7 +133,7 @@ footer .tiga h3{color:var(--gold);margin-bottom:12px}footer li{padding:5px 0}
 <section class="band duo" id="ensino">
 <div><h2>Licenciatura em Pescas e Ciência Marinha</h2><p>Prepara especialistas capazes de usar e proteger os recursos marinhos de forma sustentável.</p></div>
 <ul class="garis"><li><b>Duração:</b> 8 semestres</li><li><b>Créditos:</b> 240</li><li><b>Disciplinas:</b> 45, incluindo estágio e monografia</li></ul></section>
-<section class="band" id="areas" style="padding-top:0"><h2>Áreas de formação</h2><ul class="tiga garis" id="bd"></ul></section>
+<section class="band" id="areas" style="padding-top:0"><h2>Áreas de formação</h2><div class="plano" id="bd"></div></section>
 <section class="band warna" id="plano"><h2>Plano curricular</h2><div class="plano" id="pl"></div><p class="kecil" style="margin-top:24px">O número junto de cada disciplina indica os créditos.</p></section>
 <section class="band duo" id="dados"><div><h2>Dados do departamento</h2>
 <div class="barra"><span>Estudantes em 2018, primeiro ano de aulas</span><i style="width:33.7%"></i><b>124</b></div>
@@ -150,7 +151,14 @@ footer .tiga h3{color:var(--gold);margin-bottom:12px}footer li{padding:5px 0}
 <script>{
 // Substituir o conteúdo abaixo pelos dados oficiais do DPCM.
 const fakta=[["368","Estudantes",'<circle cx="16" cy="15" r="7"/><circle cx="33" cy="17" r="5"/><path d="M4 40c0-18 24-18 24 0zM32 28c8 0 11 5 11 12h-9"/>'],["<span class=nd></span>","Docentes",'<path d="M9 5h20l10 10v28H9zM28 5v11h11M16 25h16M16 33h16"/>'],["45","Disciplinas do curso",'<path d="M6 11h36v31H6zM6 20h36M15 6v9M33 6v9M15 28h6M27 28h6M15 35h6"/>'],["Hera","Campus, Díli",'<path d="M24 44C14 31 9 25 9 18a15 15 0 0130 0c0 7-5 13-15 26z"/><circle cx="24" cy="18" r="6"/>']];
-const bidang=["Pescas","Aquicultura","Recursos marinhos","Biotecnologia marinha","Gestão costeira","Proteção dos recursos naturais"];
+const areas=[
+["Pescas", 32, "Introdução à Ciência de Pescas", "Tecnologia das Pescas", "Introdução a Equipamentos e Armadas de Pescas", "Leis e Regulamento de Pesca", "Dinâmica Populacional", "Tecnologia de Processamento do Pescado"],
+["Aquacultura", 42, "Introdução à Aquacultura", "Nutrição e Rações em Aquacultura", "Reprodução em Aquacultura", "Engenharia da Aquacultura", "Patologia em Aquacultura", "Cultivo de Alimento Vivo", "Qualidade e Gestão da Água", "Tecnologia de Desenvolvimento do Peixe em Tanque"],
+["Ciência marinha e ambiente", 34, "Introdução à Ciência Marinha", "Oceanografia", "Limnologia", "Climatologia", "Ecologia Aquática", "Gestão Costeira Integrada", "Gestão e Avaliação do Impacto Ambiental"],
+["Biologia e ciências de base", 38, "Biologia Geral", "Biologia dos Peixes", "Botânica Aquática", "Fisiologia dos Animais Aquáticos", "Química Geral", "Química Orgânica", "Matemática I"],
+["Economia e gestão", 20, "Empreendedorismo", "Marketing Pesqueiro", "Cadeia de Valores", "Gestão de Agronegócio"],
+["Línguas e cidadania", 30, "Língua Portuguesa I", "Língua Portuguesa II", "Língua Tétum I", "Língua Tétum II", "Língua Inglesa I", "Língua Inglesa II", "Educação Cívica e Ética Moral"],
+["Investigação e prática", 44, "Metodologia de Pesquisa", "Estatística e Delineamento Experimental", "Serviços e Prática no Campo", "Estágio e Serviço Social", "Seminário de Projeto e Resultado da Pesquisa", "Monografia"]];
 const $=i=>document.getElementById(i),isi=(i,a,f)=>$(i).innerHTML=a.map(f).join('');
 isi('fakta',fakta,([n,l,s])=>`<div><svg viewBox="0 0 48 48" aria-hidden="true">${s}</svg><b>${n}</b>${l}</div>`);
 const ler=t=>(t||'').split('\n').map(l=>l.trim()).filter(l=>l&&!l.startsWith('#')).map(l=>l.split('|').map(x=>x.trim()));
@@ -173,7 +181,7 @@ const plano=[
 ["Semestre VII",["Leis e Regulamento de Pesca",6],["Dinâmica Populacional",4],["Estatística e Delineamento Experimental",6],["Tecnologia de Processamento do Pescado",4],["Serviços e Prática no Campo",4],["Tecnologia de Desenvolvimento do Peixe em Tanque",6]],
 ["Semestre VIII e conclusão",["Estágio e Serviço Social",12],["Seminário de Projeto e Resultado da Pesquisa",4],["Monografia",14]]];
 isi('pl',plano,([t,...d])=>`<div><h3>${t}</h3><ul>${d.map(([n,c])=>`<li><span>${n}</span><b>${c}</b></li>`).join('')}</ul></div>`);
-isi('bd',bidang,t=>`<li><h3>${t}</h3></li>`);
+isi('bd',areas,([t,c,...d])=>`<div><h3>${t}</h3><p class="kecil">${d.length} disciplinas, ${c} créditos</p><ul>${d.map(n=>`<li>${n}</li>`).join('')}</ul></div>`);
 const tutup=()=>{$('nav').classList.remove('buka');$('menu').setAttribute('aria-expanded','false');document.querySelectorAll('nav details').forEach(d=>d.open=false)};
 $('menu').onclick=()=>$('menu').setAttribute('aria-expanded',$('nav').classList.toggle('buka'));
 document.addEventListener('click',e=>{if(e.target.closest('nav a')||!e.target.closest('header'))tutup()});
