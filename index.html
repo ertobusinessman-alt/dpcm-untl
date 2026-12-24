@@ -100,7 +100,7 @@ footer .tiga h3{color:var(--gold);margin-bottom:12px}footer li{padding:5px 0}
 <div id="visao"><h3>Visão</h3><p>Excelência e liderança nas ciências e tecnologias das pescas e da aquicultura, ao serviço da economia azul e do Objetivo de Desenvolvimento Sustentável 14.</p><br><h3>Missão</h3><ul class="garis" style="margin-top:12px"><li>Preparar os estudantes para a vida profissional.</li><li>Desenvolver a ciência aplicada no ensino e na investigação.</li><li>Acompanhar o estado do ambiente e apoiar a segurança alimentar.</li></ul></div>
 </section>
 <section class="band warna" id="estrutura" style="padding-top:0"><h2>Direção e docentes</h2>
-<div class="chefe"><h3>Walter Oliveira Soares, L.Agr.Pe., M.Si</h3>Diretor do departamento</div><ul class="tiga garis" id="so"></ul></section>
+<div class="chefe"><h3 id="dir">Walter Oliveira Soares, L.Agr.Pe., M.Si</h3>Diretor do departamento</div><ul class="tiga garis" id="so"></ul></section>
 <section class="band duo" id="ensino">
 <div><h2>Licenciatura em Pescas e Ciência Marinha</h2><p>Prepara especialistas capazes de usar e proteger os recursos marinhos de forma sustentável.</p></div>
 <ul class="garis"><li><b>Duração:</b> 8 semestres</li><li><b>Créditos:</b> 240</li><li><b>Disciplinas:</b> 45, incluindo estágio e monografia</li></ul></section>
@@ -112,14 +112,17 @@ footer .tiga h3{color:var(--gold);margin-bottom:12px}footer li{padding:5px 0}
 <div><h3>Contactos</h3><ul><li>Faculdade: <a href="mailto:fagri@untl.edu.tl">fagri@untl.edu.tl</a></li></ul></div>
 <div><h3>Ligações rápidas</h3><ul><li><a href="https://fagri.untl.edu.tl/">Faculdade de Agricultura</a></li><li><a href="https://www.untl.edu.tl/">UNTL</a></li><li><a href="#estrutura">Direção e docentes</a></li></ul></div>
 </div><p class="akhir">© 2026 <span>Departamento de Pescas e Ciência Marinha</span> (DPCM)</p></footer>
+<script src="docentes.js"></script>
 <script>{
 // Substituir o conteúdo abaixo pelos dados oficiais do DPCM.
 const fakta=[["368","Estudantes",'<circle cx="16" cy="15" r="7"/><circle cx="33" cy="17" r="5"/><path d="M4 40c0-18 24-18 24 0zM32 28c8 0 11 5 11 12h-9"/>'],["2017","Criação do departamento",'<path d="M9 5h20l10 10v28H9zM28 5v11h11M16 25h16M16 33h16"/>'],["2018","Início das aulas",'<path d="M6 11h36v31H6zM6 20h36M15 6v9M33 6v9M15 28h6M27 28h6M15 35h6"/>'],["Hera","Campus, Díli",'<path d="M24 44C14 31 9 25 9 18a15 15 0 0130 0c0 7-5 13-15 26z"/><circle cx="24" cy="18" r="6"/>']];
 const bidang=["Pescas","Aquicultura","Recursos marinhos","Biotecnologia marinha","Gestão costeira","Proteção dos recursos naturais"];
 const $=i=>document.getElementById(i),isi=(i,a,f)=>$(i).innerHTML=a.map(f).join('');
 isi('fakta',fakta,([n,l,s])=>`<div><svg viewBox="0 0 48 48" aria-hidden="true">${s}</svg><b>${n}</b>${l}</div>`);
-const docentes=[["Alzira de Jesus dos Santos","L.PCMar., M.Si"],["Amenica Machado Fernandes",""],["Anastasia S.E. Purwatiningshi","Dr. Ir., M.Si"],["Johana D.J. Janwarin","S.Pi"],["Juliao A. Correia",""],["Julieta Nunes de Oliveira","L.PCMar., M.Kel"],["Lamdor Sitorus",""],["Lucio Belo","M.Sc."],["Maria de Fatima Noronha",""],["Mario Marques Cabral","Ph.D."],["Mario Viegas Tilman","L.Agr.Ec., M.Si"],["Norberto Gomes de Araujo","L.PCMar., M.Kel"],["Pascoal M. Belo",""],["Salensia H. Afonso",""],["Vicente de Paulo Correia",""],["Vionencia",""]];
-isi('so',docentes,([n,g])=>`<li><h3>${n}</h3>${g?`<span class="kecil">${g}</span>`:''}</li>`);
+const linhas=(window.DOCENTES||'').split('\n').map(l=>l.trim()).filter(l=>l&&!l.startsWith('#')).map(l=>{const [n,...g]=l.split('|');return[n.trim(),g.join('|').trim()]});
+const [diretor,...docentes]=linhas;
+if(diretor)$('dir').textContent=diretor.filter(Boolean).join(', ');
+for(const [n,g] of docentes){const li=document.createElement('li'),h=document.createElement('h3');h.textContent=n;li.append(h);if(g){const x=document.createElement('span');x.className='kecil';x.textContent=g;li.append(x)}$('so').append(li)}
 const plano=[
 ["Semestre I",["Língua Portuguesa I",4],["Língua Tétum I",4],["Língua Inglesa I",4],["Matemática I",6],["Introdução à Ciência de Pescas",6],["Química Geral",6]],
 ["Semestre II",["Língua Portuguesa II",5],["Língua Tétum II",5],["Língua Inglesa II",5],["Educação Cívica e Ética Moral",3],["Introdução à Ciência Marinha",6],["Biologia Geral",6]],
