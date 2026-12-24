@@ -1,0 +1,132 @@
+SEMUA ISI WEBSITE DPCM ADA DI FILE INI
+
+Cara mengedit:
+1. Ubah teksnya. Tanda | memisahkan kolom, jadi jangan dihapus.
+2. Satu baris untuk satu isi. Untuk menambah, buat baris baru. Untuk menghapus, hapus barisnya.
+3. Baris yang diawali tanda # tidak tampil di website.
+4. Jangan ubah baris judul yang diapit tanda ===
+5. Klik "Commit changes" dua kali, tunggu beberapa menit, lalu buka website.
+
+
+=== PIMPINAN ===
+# Jabatan | Nama. Urut dari paling atas. Baris terakhir harus direktur departemen.
+Reitor da Universidade Nacional Timor Lorosa’e | Prof. Doutor Joviano António da Costa, M.Eng.
+Decano da Faculdade de Agricultura | Graciano Soares Gomes, Ph.D.
+Diretor do departamento | Walter Oliveira Soares, L.Agr.Pe., M.Si
+
+
+=== BAGIAN ===
+# Bagian di bawah direktur: Jabatan | Nama. Kotak dosen dan mahasiswa muncul otomatis.
+Administração do DPCM | Apolinário R. da Costa, L.Ec
+# Vice-diretor do departamento | Nama lengkap
+# Secretário do departamento | Nama lengkap
+# Chefe do laboratório | Nama lengkap
+
+
+=== DOSEN ===
+# Nama | Gelar
+Walter Oliveira Soares | L.Agr.Pe., M.Si
+Anastasia S.E. Purwatiningshi | Dr. Ir., M.Si
+Mario Viegas Tilman | L. Agr.Ec.,M.Sc
+Johana D.J. Janwarin | S.Pi
+Alzira de Jesus dos Santos | L.PCMar., M.Si
+Julieta Nunes de Oliveira | L.PCMar., M.Kel
+Norberto Gomes de Araujo | L.PCMar., M.Kel
+
+
+=== MAHASISWA ===
+# Tahun atau keterangan | Jumlah. Baris terakhir adalah jumlah sekarang.
+Estudantes em 2018, primeiro ano de aulas | 124
+Estudantes atualmente | 368
+
+
+=== BERITA ===
+# Tanggal | Judul | Ringkasan. Yang terbaru di paling atas.
+# 24/12/2026 | Contoh judul berita | Contoh ringkasan satu kalimat.
+
+
+=== AGENDA ===
+# Tanggal | Nama kegiatan | Tempat
+# 15/01/2027 | Contoh nama kegiatan | Campus de Hera
+
+
+=== DOKUMEN ===
+# Tanggal | Judul | Link (https://...)
+# 10/01/2027 | Contoh judul dokumen | https://contoh.com/dokumen.pdf
+
+
+=== KONTAK ===
+# Keterangan | Isi
+Faculdade | fagri@untl.edu.tl
+# Departamento | email departemen
+# Telefone | nomor telepon
+
+
+=== ALAMAT ===
+Avenida Akanuno, Hera, Díli, Timor-Leste
+Faculdade de Agricultura, UNTL
+
+
+=== SEJARAH ===
+# Satu baris untuk satu paragraf.
+O processo de criação começou em 2006 e foi retomado em 2008. O departamento foi formalmente criado em 2017 e abriu as aulas em 2018, com 124 estudantes.
+É um dos sete departamentos da Faculdade de Agricultura da UNTL, no campus de Hera, em Díli. O curso começou centrado na pesca tradicional e combina várias disciplinas com uma forte componente prática.
+
+
+=== VISI ===
+Excelência e liderança nas ciências e tecnologias das pescas e da aquicultura, ao serviço da economia azul e do Objetivo de Desenvolvimento Sustentável 14.
+
+
+=== MISI ===
+Preparar os estudantes para a vida profissional.
+Desenvolver a ciência aplicada no ensino e na investigação.
+Acompanhar o estado do ambiente e apoiar a segurança alimentar.
+
+
+=== MATA KULIAH ===
+# Semester | Nama mata kuliah | Kredit | Area
+Semestre I | Língua Portuguesa I | 4 | Línguas e cidadania
+Semestre I | Língua Tétum I | 4 | Línguas e cidadania
+Semestre I | Língua Inglesa I | 4 | Línguas e cidadania
+Semestre I | Matemática I | 6 | Biologia e ciências de base
+Semestre I | Introdução à Ciência de Pescas | 6 | Pescas
+Semestre I | Química Geral | 6 | Biologia e ciências de base
+Semestre II | Língua Portuguesa II | 5 | Línguas e cidadania
+Semestre II | Língua Tétum II | 5 | Línguas e cidadania
+Semestre II | Língua Inglesa II | 5 | Línguas e cidadania
+Semestre II | Educação Cívica e Ética Moral | 3 | Línguas e cidadania
+Semestre II | Introdução à Ciência Marinha | 6 | Ciência marinha e ambiente
+Semestre II | Biologia Geral | 6 | Biologia e ciências de base
+Semestre III | Química Orgânica | 6 | Biologia e ciências de base
+Semestre III | Biologia dos Peixes | 4 | Biologia e ciências de base
+Semestre III | Botânica Aquática | 6 | Biologia e ciências de base
+Semestre III | Empreendedorismo | 4 | Economia e gestão
+Semestre III | Ecologia Aquática | 4 | Ciência marinha e ambiente
+Semestre III | Introdução à Aquacultura | 6 | Aquacultura
+Semestre IV | Climatologia | 6 | Ciência marinha e ambiente
+Semestre IV | Limnologia | 4 | Ciência marinha e ambiente
+Semestre IV | Nutrição e Rações em Aquacultura | 6 | Aquacultura
+Semestre IV | Reprodução em Aquacultura | 4 | Aquacultura
+Semestre IV | Fisiologia dos Animais Aquáticos | 4 | Biologia e ciências de base
+Semestre IV | Tecnologia das Pescas | 6 | Pescas
+Semestre V | Qualidade e Gestão da Água | 6 | Aquacultura
+Semestre V | Engenharia da Aquacultura | 4 | Aquacultura
+Semestre V | Patologia em Aquacultura | 6 | Aquacultura
+Semestre V | Cultivo de Alimento Vivo | 4 | Aquacultura
+Semestre V | Metodologia de Pesquisa | 4 | Investigação e prática
+Semestre V | Gestão Costeira Integrada | 6 | Ciência marinha e ambiente
+Semestre VI | Marketing Pesqueiro | 6 | Economia e gestão
+Semestre VI | Cadeia de Valores | 4 | Economia e gestão
+Semestre VI | Gestão de Agronegócio | 6 | Economia e gestão
+Semestre VI | Gestão e Avaliação do Impacto Ambiental | 4 | Ciência marinha e ambiente
+Semestre VI | Oceanografia | 4 | Ciência marinha e ambiente
+Semestre VI | Introdução a Equipamentos e Armadas de Pescas | 6 | Pescas
+Semestre VII | Leis e Regulamento de Pesca | 6 | Pescas
+Semestre VII | Dinâmica Populacional | 4 | Pescas
+Semestre VII | Estatística e Delineamento Experimental | 6 | Investigação e prática
+Semestre VII | Tecnologia de Processamento do Pescado | 4 | Pescas
+Semestre VII | Serviços e Prática no Campo | 4 | Investigação e prática
+Semestre VII | Tecnologia de Desenvolvimento do Peixe em Tanque | 6 | Aquacultura
+Semestre VIII e conclusão | Estágio e Serviço Social | 12 | Investigação e prática
+Semestre VIII e conclusão | Seminário de Projeto e Resultado da Pesquisa | 4 | Investigação e prática
+Semestre VIII e conclusão | Monografia | 14 | Investigação e prática

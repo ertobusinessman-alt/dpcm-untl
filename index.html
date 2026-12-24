@@ -59,7 +59,9 @@ time,.kecil{color:var(--soft);font-size:15px}
 .no{position:relative;max-width:520px;margin:0 auto 32px;padding:14px 18px;border:2px solid var(--link);background:var(--bg)}
 .no::after{content:"";position:absolute;left:50%;top:calc(100% + 2px);height:32px;border-left:2px solid var(--link)}
 .chefe{background:var(--red);border-color:var(--red);color:#fff}
-.org ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.org ul{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr)}
+.org ul.muitos{grid-auto-flow:row;grid-template-columns:repeat(4,minmax(0,1fr))}.org ul.muitos li::before,.org ul.muitos li::after{display:none}
+#sej p,#vis p{margin-bottom:22px}
 .org li{position:relative;padding:32px 12px 0}
 .org li::before{content:"";position:absolute;top:0;left:0;right:0;border-top:2px solid var(--link)}.org li:first-child::before{left:50%}.org li:last-child::before{right:50%}
 .org li::after{content:"";position:absolute;top:0;left:50%;height:28px;border-left:2px solid var(--link)}
@@ -76,7 +78,7 @@ footer{background:var(--deep);color:#fff}footer a{color:#fff}
 footer .tiga h3{color:var(--gold);margin-bottom:12px}footer li{padding:5px 0}
 .akhir{border-top:1px solid #ffffff40;margin-top:36px;padding-top:18px;font-size:15px}
 @media(max-width:1040px){#menu{display:block}nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--bg);border-bottom:1px solid var(--line);padding:8px 16px;max-height:75vh;overflow:auto}nav.buka{display:block}nav details ul{position:static;width:auto;border:0;box-shadow:none;padding:0 0 0 14px}}
-@media(max-width:760px){.entrada,.tres{grid-template-columns:minmax(0,1fr)}.org ul{grid-template-columns:minmax(0,1fr)}.org li{padding:14px 0;border-bottom:1px solid var(--line)}.org li::before,.org li::after{display:none}.duo{grid-template-columns:minmax(0,1fr)}.tiga{grid-template-columns:minmax(0,1fr)}.fakta{grid-template-columns:repeat(2,minmax(0,1fr))}.brand small{display:none}}
+@media(max-width:760px){.entrada,.tres{grid-template-columns:minmax(0,1fr)}.org ul,.org ul.muitos{grid-auto-flow:row;grid-template-columns:minmax(0,1fr)}.org li{padding:14px 0;border-bottom:1px solid var(--line)}.org li::before,.org li::after{display:none}.duo{grid-template-columns:minmax(0,1fr)}.tiga{grid-template-columns:minmax(0,1fr)}.fakta{grid-template-columns:repeat(2,minmax(0,1fr))}.brand small{display:none}}
 @media(min-width:481px) and (max-width:1040px){.plano{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:480px){.berita,.plano{grid-template-columns:minmax(0,1fr)}.hero{min-height:600px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -119,69 +121,63 @@ footer .tiga h3{color:var(--gold);margin-bottom:12px}footer li{padding:5px 0}
 </section>
 <section class="band fakta" aria-label="Números principais" id="fakta"></section>
 <section class="band warna duo" id="perfil">
-<div><h2>Sobre o DPCM</h2><p>O processo de criação começou em 2006 e foi retomado em 2008. O departamento foi formalmente criado em 2017 e abriu as aulas em 2018, com 124 estudantes.</p><br><p>É um dos sete departamentos da Faculdade de Agricultura da UNTL, no campus de Hera, em Díli. O curso começou centrado na pesca tradicional e combina várias disciplinas com uma forte componente prática.</p></div>
-<div id="visao"><h3>Visão</h3><p>Excelência e liderança nas ciências e tecnologias das pescas e da aquicultura, ao serviço da economia azul e do Objetivo de Desenvolvimento Sustentável 14.</p><br><h3>Missão</h3><ul class="garis" style="margin-top:12px"><li>Preparar os estudantes para a vida profissional.</li><li>Desenvolver a ciência aplicada no ensino e na investigação.</li><li>Acompanhar o estado do ambiente e apoiar a segurança alimentar.</li></ul></div>
+<div><h2>Sobre o DPCM</h2><div id="sej"></div></div>
+<div id="visao"><h3>Visão</h3><div id="vis"></div><h3>Missão</h3><ul class="garis" id="mis" style="margin-top:12px"></ul></div>
 </section>
 <section class="band" id="estrutura"><h2>Estrutura organizacional</h2>
-<div class="org">
-<div class="no">Reitor da Universidade Nacional Timor Lorosa’e<b>Prof. Doutor Joviano António da Costa, M.Eng.</b></div>
-<div class="no">Decano da Faculdade de Agricultura<b>Graciano Soares Gomes, Ph.D.</b></div>
-<div class="no chefe">Diretor do departamento<b id="dir2"></b></div>
-<ul><li>Administração do DPCM<b>Apolinário R. da Costa, L.Ec</b></li><li>Corpo docente<b><a href="#docentes"><span class="nd"></span> docentes</a></b></li><li>Estudantes<b>368 estudantes</b></li></ul>
-</div></section>
+<div class="org"><div id="pim"></div><ul id="bag"></ul></div></section>
 <section class="band warna" id="docentes"><h2>Docentes</h2><ul class="tiga garis" id="so"></ul></section>
 <section class="band duo" id="ensino">
 <div><h2>Licenciatura em Pescas e Ciência Marinha</h2><p>Prepara especialistas capazes de usar e proteger os recursos marinhos de forma sustentável.</p></div>
-<ul class="garis"><li><b>Duração:</b> 8 semestres</li><li><b>Créditos:</b> 240</li><li><b>Disciplinas:</b> 45, incluindo estágio e monografia</li></ul></section>
+<ul class="garis"><li><b>Duração:</b> 8 semestres</li><li><b>Créditos:</b> <span class="nc"></span></li><li><b>Disciplinas:</b> <span class="nm"></span>, incluindo estágio e monografia</li></ul></section>
 <section class="band" id="areas" style="padding-top:0"><h2>Áreas de formação</h2><div class="plano" id="bd"></div></section>
 <section class="band warna" id="plano"><h2>Plano curricular</h2><div class="plano" id="pl"></div><p class="kecil" style="margin-top:24px">O número junto de cada disciplina indica os créditos.</p></section>
 <section class="band duo" id="dados"><div><h2>Dados do departamento</h2>
-<div class="barra"><span>Estudantes em 2018, primeiro ano de aulas</span><i style="width:33.7%"></i><b>124</b></div>
-<div class="barra"><span>Estudantes atualmente</span><i style="width:100%"></i><b>368</b></div>
+<div id="mah"></div>
 <p class="kecil">Fonte: <a href="https://fagri.untl.edu.tl/frontend_web/department_detail/5/pt/">página do departamento em fagri.untl.edu.tl</a>, consultada em dezembro de 2026.</p></div>
-<ul class="garis"><li><b>Criação do departamento:</b> 2017</li><li><b>Início das aulas:</b> 2018</li><li><b>Duração do curso:</b> 8 semestres</li><li><b>Créditos do curso:</b> 240</li></ul></section>
+<ul class="garis"><li><b>Criação do departamento:</b> 2017</li><li><b>Início das aulas:</b> 2018</li><li><b>Duração do curso:</b> 8 semestres</li><li><b>Créditos do curso:</b> <span class="nc"></span></li></ul></section>
 </main>
 <footer class="band" id="contactos"><h2>Contacte o DPCM</h2><div class="tiga">
-<div><h3>Sede</h3><ul><li>Avenida Akanuno, Hera, Díli, Timor-Leste</li><li>Faculdade de Agricultura, UNTL</li></ul></div>
-<div><h3>Contactos</h3><ul><li>Faculdade: <a href="mailto:fagri@untl.edu.tl">fagri@untl.edu.tl</a></li></ul></div>
+<div><h3>Sede</h3><ul id="ala"></ul></div>
+<div><h3>Contactos</h3><ul id="kon"></ul></div>
 <div><h3>Ligações rápidas</h3><ul><li><a href="https://fagri.untl.edu.tl/">Faculdade de Agricultura</a></li><li><a href="https://www.untl.edu.tl/">UNTL</a></li><li><a href="#estrutura">Estrutura organizacional</a></li></ul></div>
 </div><p class="akhir">© 2026 <span>Departamento de Pescas e Ciência Marinha</span> (DPCM)</p></footer>
-<script src="docentes.js"></script>
-<script src="noticias.js"></script>
 <script>{
-// Substituir o conteúdo abaixo pelos dados oficiais do DPCM.
-const fakta=[["368","Estudantes",'<circle cx="16" cy="15" r="7"/><circle cx="33" cy="17" r="5"/><path d="M4 40c0-18 24-18 24 0zM32 28c8 0 11 5 11 12h-9"/>'],["<span class=nd></span>","Docentes",'<path d="M9 5h20l10 10v28H9zM28 5v11h11M16 25h16M16 33h16"/>'],["45","Disciplinas do curso",'<path d="M6 11h36v31H6zM6 20h36M15 6v9M33 6v9M15 28h6M27 28h6M15 35h6"/>'],["Hera","Campus, Díli",'<path d="M24 44C14 31 9 25 9 18a15 15 0 0130 0c0 7-5 13-15 26z"/><circle cx="24" cy="18" r="6"/>']];
-const areas=[
-["Pescas", 32, "Introdução à Ciência de Pescas", "Tecnologia das Pescas", "Introdução a Equipamentos e Armadas de Pescas", "Leis e Regulamento de Pesca", "Dinâmica Populacional", "Tecnologia de Processamento do Pescado"],
-["Aquacultura", 42, "Introdução à Aquacultura", "Nutrição e Rações em Aquacultura", "Reprodução em Aquacultura", "Engenharia da Aquacultura", "Patologia em Aquacultura", "Cultivo de Alimento Vivo", "Qualidade e Gestão da Água", "Tecnologia de Desenvolvimento do Peixe em Tanque"],
-["Ciência marinha e ambiente", 34, "Introdução à Ciência Marinha", "Oceanografia", "Limnologia", "Climatologia", "Ecologia Aquática", "Gestão Costeira Integrada", "Gestão e Avaliação do Impacto Ambiental"],
-["Biologia e ciências de base", 38, "Biologia Geral", "Biologia dos Peixes", "Botânica Aquática", "Fisiologia dos Animais Aquáticos", "Química Geral", "Química Orgânica", "Matemática I"],
-["Economia e gestão", 20, "Empreendedorismo", "Marketing Pesqueiro", "Cadeia de Valores", "Gestão de Agronegócio"],
-["Línguas e cidadania", 30, "Língua Portuguesa I", "Língua Portuguesa II", "Língua Tétum I", "Língua Tétum II", "Língua Inglesa I", "Língua Inglesa II", "Educação Cívica e Ética Moral"],
-["Investigação e prática", 44, "Metodologia de Pesquisa", "Estatística e Delineamento Experimental", "Serviços e Prática no Campo", "Estágio e Serviço Social", "Seminário de Projeto e Resultado da Pesquisa", "Monografia"]];
+// O conteúdo do site está em isi-website.txt.
+const fakta=[["<span class=ne></span>","Estudantes",'<circle cx="16" cy="15" r="7"/><circle cx="33" cy="17" r="5"/><path d="M4 40c0-18 24-18 24 0zM32 28c8 0 11 5 11 12h-9"/>'],["<span class=nd></span>","Docentes",'<path d="M9 5h20l10 10v28H9zM28 5v11h11M16 25h16M16 33h16"/>'],["<span class=nm></span>","Disciplinas do curso",'<path d="M6 11h36v31H6zM6 20h36M15 6v9M33 6v9M15 28h6M27 28h6M15 35h6"/>'],["Hera","Campus, Díli",'<path d="M24 44C14 31 9 25 9 18a15 15 0 0130 0c0 7-5 13-15 26z"/><circle cx="24" cy="18" r="6"/>']];
 const $=i=>document.getElementById(i),isi=(i,a,f)=>$(i).innerHTML=a.map(f).join('');
 isi('fakta',fakta,([n,l,s])=>`<div><svg viewBox="0 0 48 48" aria-hidden="true">${s}</svg><b>${n}</b>${l}</div>`);
-const ler=t=>(t||'').split('\n').map(l=>l.trim()).filter(l=>l&&!l.startsWith('#')).map(l=>l.split('|').map(x=>x.trim()));
-const linhas=ler(window.DOCENTES);
-document.querySelectorAll('.nd').forEach(e=>e.textContent=linhas.length);
-const [diretor,...docentes]=linhas;
-if(diretor)$('dir').textContent=$('dir2').textContent=diretor.filter(Boolean).join(', ');
-for(const [n,g] of docentes){const li=document.createElement('li'),h=document.createElement('h3');h.textContent=n;li.append(h);if(g){const x=document.createElement('span');x.className='kecil';x.textContent=g;li.append(x)}$('so').append(li)}
-const lista=(id,t,vazio)=>{const a=ler(t);for(const [d,n,x] of a.length?a:[['',vazio,'']]){const li=document.createElement('li'),e=(g,c,v)=>{if(v){const y=document.createElement(g);y.className=c;y.textContent=v;li.append(y);return y}};e('span','kecil',d);if(!a.length)e('p','kecil',n);else if(id==='dok'&&/^https?:\/\//.test(x||'')){const h=e('h3','','.');const k=document.createElement('a');k.href=x;k.textContent=n;h.replaceChildren(k)}else{e('h3','',n);e('p','',x)}$(id).append(li)}};
-lista('ag',window.AGENDA,'As próximas atividades serão anunciadas aqui.');
-lista('lb',window.NOTICIAS,'As notícias do departamento serão publicadas aqui.');
-lista('dok',window.DOCUMENTOS,'Os documentos do departamento serão publicados aqui.');
-const plano=[
-["Semestre I",["Língua Portuguesa I",4],["Língua Tétum I",4],["Língua Inglesa I",4],["Matemática I",6],["Introdução à Ciência de Pescas",6],["Química Geral",6]],
-["Semestre II",["Língua Portuguesa II",5],["Língua Tétum II",5],["Língua Inglesa II",5],["Educação Cívica e Ética Moral",3],["Introdução à Ciência Marinha",6],["Biologia Geral",6]],
-["Semestre III",["Química Orgânica",6],["Biologia dos Peixes",4],["Botânica Aquática",6],["Empreendedorismo",4],["Ecologia Aquática",4],["Introdução à Aquacultura",6]],
-["Semestre IV",["Climatologia",6],["Limnologia",4],["Nutrição e Rações em Aquacultura",6],["Reprodução em Aquacultura",4],["Fisiologia dos Animais Aquáticos",4],["Tecnologia das Pescas",6]],
-["Semestre V",["Qualidade e Gestão da Água",6],["Engenharia da Aquacultura",4],["Patologia em Aquacultura",6],["Cultivo de Alimento Vivo",4],["Metodologia de Pesquisa",4],["Gestão Costeira Integrada",6]],
-["Semestre VI",["Marketing Pesqueiro",6],["Cadeia de Valores",4],["Gestão de Agronegócio",6],["Gestão e Avaliação do Impacto Ambiental",4],["Oceanografia",4],["Introdução a Equipamentos e Armadas de Pescas",6]],
-["Semestre VII",["Leis e Regulamento de Pesca",6],["Dinâmica Populacional",4],["Estatística e Delineamento Experimental",6],["Tecnologia de Processamento do Pescado",4],["Serviços e Prática no Campo",4],["Tecnologia de Desenvolvimento do Peixe em Tanque",6]],
-["Semestre VIII e conclusão",["Estágio e Serviço Social",12],["Seminário de Projeto e Resultado da Pesquisa",4],["Monografia",14]]];
-isi('pl',plano,([t,...d])=>`<div><h3>${t}</h3><ul>${d.map(([n,c])=>`<li><span>${n}</span><b>${c}</b></li>`).join('')}</ul></div>`);
-isi('bd',areas,([t,c,...d])=>`<div><h3>${t}</h3><p class="kecil">${d.length} disciplinas, ${c} créditos</p><ul>${d.map(n=>`<li>${n}</li>`).join('')}</ul></div>`);
+const el=(g,t,c)=>{const e=document.createElement(g);if(t)e.textContent=t;if(c)e.className=c;return e};
+const por=(id,...f)=>$(id).replaceChildren(...f);
+const ler=t=>{const o={};let k='';for(const l of t.replace(/\r/g,'').split('\n').map(x=>x.trim())){if(/^=+/.test(l)){k=l.replace(/=/g,'').trim().toUpperCase();o[k]??=[]}else if(k&&l&&!l.startsWith('#'))o[k].push(l.split('|').map(x=>x.trim()))}return o};
+const montar=o=>{
+const S=k=>o[k]||[],tudo=(c,v)=>document.querySelectorAll(c).forEach(e=>e.textContent=v);
+const pim=S('PIMPINAN'),dosen=S('DOSEN'),mah=S('MAHASISWA'),mk=S('MATA KULIAH'),num=x=>+String(x||'').replace(/\D/g,'')||0;
+const agora=mah.length?mah[mah.length-1][1]:'',creditos=a=>a.reduce((n,m)=>n+num(m[2]),0);
+tudo('.nd',dosen.length);tudo('.ne',agora);tudo('.nm',mk.length);tudo('.nc',creditos(mk));
+if(pim.length)$('dir').textContent=pim[pim.length-1][1]||'';
+por('pim',...pim.map(([j,n],i)=>{const e=el('div',j,i===pim.length-1?'no chefe':'no');e.append(el('b',n));return e}));
+const ramo=(j,n,h)=>{const e=el('li',j),b=el('b',h?'':n);if(h){const a=el('a',n);a.href=h;b.append(a)}e.append(b);return e};
+const bag=[...S('BAGIAN').map(([j,n])=>ramo(j,n)),ramo('Corpo docente',dosen.length+' docentes','#docentes'),ramo('Estudantes',agora+' estudantes')];
+por('bag',...bag);$('bag').className=bag.length>5?'muitos':'';
+por('so',...dosen.map(([n,...g])=>{const e=el('li');e.append(el('h3',n));if(g.join(''))e.append(el('span',g.join(' '),'kecil'));return e}));
+const max=Math.max(1,...mah.map(m=>num(m[1])));
+por('mah',...mah.map(([t,n])=>{const e=el('div','','barra'),i=el('i');i.style.width=num(n)/max*100+'%';e.append(el('span',t),i,el('b',n));return e}));
+const lista=(id,k,vazio)=>{const a=S(k);por(id,...(a.length?a.map(([d,n,x])=>{const e=el('li'),h=el('h3',n);if(id==='dok'&&/^https?:\/\//.test(x||'')){const l=el('a',n);l.href=x;h.replaceChildren(l);x=''}e.append(el('span',d,'kecil'),h);if(x)e.append(el('p',x));return e}):[el('li',vazio,'kecil')]))};
+lista('ag','AGENDA','As próximas atividades serão anunciadas aqui.');
+lista('lb','BERITA','As notícias do departamento serão publicadas aqui.');
+lista('dok','DOKUMEN','Os documentos do departamento serão publicados aqui.');
+por('kon',...S('KONTAK').map(([t,v=''])=>{const e=el('li',v?t+': ':t);if(/^\S+@\S+$/.test(v)){const a=el('a',v);a.href='mailto:'+v;e.append(a)}else e.append(v);return e}));
+const texto=(id,k,g)=>por(id,...S(k).map(l=>el(g,l.join(' | '))));
+texto('ala','ALAMAT','li');texto('sej','SEJARAH','p');texto('vis','VISI','p');texto('mis','MISI','li');
+const grupos=i=>{const m=new Map();for(const x of mk){const k=x[i]||'Outras disciplinas';m.has(k)?m.get(k).push(x):m.set(k,[x])}return[...m]};
+const bloco=(t,sub,itens)=>{const e=el('div'),u=el('ul');e.append(el('h3',t));if(sub)e.append(el('p',sub,'kecil'));u.append(...itens);e.append(u);return e};
+por('pl',...grupos(0).map(([t,a])=>bloco(t,'',a.map(m=>{const e=el('li');e.append(el('span',m[1]),el('b',m[2]));return e}))));
+const ordem=['Pescas','Aquacultura','Ciência marinha e ambiente','Biologia e ciências de base','Economia e gestão','Línguas e cidadania','Investigação e prática'],pos=t=>(ordem.indexOf(t)+100)%100;
+por('bd',...grupos(3).sort((a,b)=>pos(a[0])-pos(b[0])).map(([t,a])=>bloco(t,`${a.length} disciplinas, ${creditos(a)} créditos`,a.map(m=>el('li',m[1])))));
+if(location.hash.length>1)document.getElementById(location.hash.slice(1))?.scrollIntoView();
+};
+fetch('isi-website.txt',{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.text()}).then(t=>montar(ler(t))).catch(e=>{console.error(e);$('dir').textContent='Não foi possível carregar os dados. Atualize a página.'});
 const tutup=()=>{$('nav').classList.remove('buka');$('menu').setAttribute('aria-expanded','false');document.querySelectorAll('nav details').forEach(d=>d.open=false)};
 $('menu').onclick=()=>$('menu').setAttribute('aria-expanded',$('nav').classList.toggle('buka'));
 document.addEventListener('click',e=>{if(e.target.closest('nav a')||!e.target.closest('header'))tutup()});
