@@ -17,21 +17,24 @@ Diretor do departamento DPCM | Walter Oliveira Soares, L.Agr.Pe., M.Si
 
 === BAGIAN ===
 # Bagian di bawah direktur: Jabatan | Nama. Kotak dosen dan mahasiswa muncul otomatis.
-Administração do DPCM | Apolinário R. da Costa, L.Ec
-# Vice-diretor do departamento | Anastasia S.E. Purwatiningshi | Dr. Ir., M.Si
+Vice-diretor do departamento | Dr. Ir. Anastasia Sri E. Purwatiningshi, M.Si
+Administração do DPCM | Geovania Casimiro Madeira, L.PCMar.
 # Secretário do departamento | Nama lengkap
 # Chefe do laboratório | Nama lengkap
 
 
 === DOSEN ===
-# Nama | Gelar
-Walter Oliveira Soares | L.Agr.Pe., M.Si
-Anastasia S.E. Purwatiningshi | Dr. Ir., M.Si
-Mario Viegas Tilman | L. Agr.Ec.,M.Sc
-Johana D.J. Janwarin | S.Pi
-Alzira de Jesus dos Santos | L.PCMar., M.Si
-Julieta Nunes de Oliveira | L.PCMar., M.Kel
-Norberto Gomes de Araujo | L.PCMar., M.Kel
+# Nama | Gelar | Spesialisasi
+Walter Oliveira Soares | L.Agr.Pe., M.Si | Biometria e ciência marinha
+Anastasia Sri E. Purwatiningshi | Dr. Ir., M.Si | Ciência das pescas
+Mario Viegas Tilman | L.Agr.Ec., M.Sc | Economia social das pescas
+Vionencia P.S. Faria Freitas | L.Agr.Ec., M.Si | Economia social
+Faustino dos Santos Pereira | S.Pi., M.Fsc | Ciência das pescas
+Maria Madalena Pereira | S.Pi., M.Fsc | Ciência das pescas
+Junierça Maria da Costa | L.Ed., M.Fsc | Ciência das pescas
+Alzira de Jesus dos Santos | L.PCMar., M.Si | Pescas e ciência marinha
+Julieta Nunes de Oliveira | L.PCMar., M.Kel | Pescas e ciência marinha
+Norberto Gomes de Araujo | L.PCMar., M.Kel | Pescas e ciência marinha
 
 
 === MAHASISWA ===
